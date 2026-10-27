@@ -32,8 +32,8 @@ I will not be utilizing any shared material in this project.
 
 # Source Code Organization
 
-Buildroot will be hosted in this repository.
+Buildroot will be hosted at this repository.
 
-The Temperature Control application code will be hosted in a repository at [TBD]
+The temperature controller application code will be hosted in a repository at https://github.com/joseph-janadi/temp-controller.git.
 
 # Schedule Page
