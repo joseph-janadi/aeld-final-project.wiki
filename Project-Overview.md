@@ -32,7 +32,7 @@ I will not be utilizing any shared material in this project.
 
 # Source Code Organization
 
-The Buildroot repository will be hosted at [TBD]
+Buildroot will be hosted in this repository.
 
 The Temperature Control application code will be hosted in a repository at [TBD]
 
