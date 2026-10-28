@@ -37,3 +37,5 @@ Buildroot will be hosted at this repository.
 The temperature controller application code will be hosted in a repository at https://github.com/joseph-janadi/temp-controller.git.
 
 # Schedule Page
+
+[Project Schedule](https://github.com/users/joseph-janadi/projects/1)
