@@ -4,7 +4,7 @@ The goal of this project is to implement a temperature-control system. A tempera
 
 The hardware block diagram for the system is shown below.
 
-<img width="631" height="442" alt="hw-block-diagram" src="https://github.com/user-attachments/assets/7ea7fcea-1127-4a13-81d7-245cc0b9031d" />
+<img width="631" height="442" alt="hw-block-diagram" src="https://github.com/user-attachments/assets/5dd08ff7-c727-408d-8e73-ae00fb83ea4d" />
 
 # Target Build System
 
@@ -38,7 +38,7 @@ I will not be utilizing any shared material in this project.
 
 Buildroot will be hosted in [this](https://github.com/joseph-janadi/aeld-final-project.git) repository.
 
-The temperature controller application code will be hosted in a repository at [temp-controller](https://github.com/joseph-janadi/temp-controller.git).
+The temperature controller application code will be hosted in a repository at [temperature-controller](https://github.com/joseph-janadi/temperature-controller.git).
 
 # Schedule Page
 
