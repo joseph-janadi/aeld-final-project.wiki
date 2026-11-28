@@ -1,6 +1,6 @@
 # Overview
 
-The goal of this project is to implement a temperature-control system. A temperature sensor is heated using a power resistor. When the measured temperature reaches a specified threshold, a status LED is turned on and a fan is activated to cool the sensor. The fan speed is adjusted proportionally to the temperature deviation from the threshold. When the temperature drops below the specified threshold, the status LED and the fan are turned off.
+The goal of this project is to implement a temperature-control system. A temperature sensor is heated using a power resistor. When the measured temperature is above a specified lower threshold, a fan is activated to cool the sensor. The fan speed is adjusted proportionally to the temperature deviation from the lower threshold until a specified upper threshold is reached, above which point the fan is set to maximum speed. The fan speed is determined by measuring pulse rate.
 
 The hardware block diagram for the system is shown below.
 
