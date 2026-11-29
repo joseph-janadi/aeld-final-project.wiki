@@ -14,3 +14,5 @@ The most difficult challenges when implementing this project were:
 ## Lessons Learned
 
 - The fact that one init script runs before another does not necessarily mean that it will finish executing before the other starts.
+- GitHub Projects makes it very simple to create, organize, and configure issues to keep track of a project's progress and to mark issues as completed from git commit messages.
+- It is essential to implement a signal handler to trigger resource clean up when the application is terminated so that the system returns to a state in which those resources are free to be used again.
