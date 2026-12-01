@@ -8,9 +8,9 @@ See [Video Demo](https://drive.google.com/file/d/1DKctM8RZ6Ort1U-NFaf8zfA3EoPDDF
 
 The video demonstrates:
 - Buildroot setup
-- Temperature measurement
+- Measuring and reporting temperature
 - Powering the heating element
-- Setting and reporting fan speed
+- Setting fan speed in proportion to temperature and reporting it
 - Clean init and shutdown of application
 
 ## Challenges
