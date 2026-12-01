@@ -4,6 +4,15 @@ This page provides an overview of the AESD Final Project that I built.
 
 # Video Outline
 
+See [Video Demo](https://drive.google.com/file/d/1DKctM8RZ6Ort1U-NFaf8zfA3EoPDDF2Y/view?usp=sharing)
+
+The video demonstrates:
+- Buildroot setup
+- Temperature measurement
+- Powering the heating element
+- Setting and reporting fan speed
+- Clean init and shutdown of application
+
 ## Challenges
 
 The most difficult challenges when implementing this project were:
