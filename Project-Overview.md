@@ -39,3 +39,7 @@ The temperature controller application code will be hosted in a repository at [t
 # Schedule Page
 
 [Project Schedule](https://github.com/users/joseph-janadi/projects/1)
+
+# Student Video Demo
+
+[Video Demo Page](https://github.com/joseph-janadi/aeld-final-project/wiki/Final-Project-Video)
